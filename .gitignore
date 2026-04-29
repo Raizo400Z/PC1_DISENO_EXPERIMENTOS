@@ -1,0 +1,12 @@
+bin/
+obj/
+.dotnet/
+.vs/
+.vscode/
+
+*.user
+*.suo
+*.cache
+
+TestResults/
+coverage/
